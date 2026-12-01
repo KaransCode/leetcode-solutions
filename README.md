@@ -250,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0182-duplicate-emails](https://github.com/KaransCode/leetcode-solutions/tree/master/0182-duplicate-emails) |
 | [0183-customers-who-never-order](https://github.com/KaransCode/leetcode-solutions/tree/master/0183-customers-who-never-order) |
 | [0196-delete-duplicate-emails](https://github.com/KaransCode/leetcode-solutions/tree/master/0196-delete-duplicate-emails) |
+| [0262-trips-and-users](https://github.com/KaransCode/leetcode-solutions/tree/master/0262-trips-and-users) |
 | [0550-game-play-analysis-iv](https://github.com/KaransCode/leetcode-solutions/tree/master/0550-game-play-analysis-iv) |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/KaransCode/leetcode-solutions/tree/master/0570-managers-with-at-least-5-direct-reports) |
 | [0577-employee-bonus](https://github.com/KaransCode/leetcode-solutions/tree/master/0577-employee-bonus) |
