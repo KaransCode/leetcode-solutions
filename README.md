@@ -290,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1978-employees-whose-manager-left-the-company](https://github.com/KaransCode/leetcode-solutions/tree/master/1978-employees-whose-manager-left-the-company) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/KaransCode/leetcode-solutions/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
 | [3220-odd-and-even-transactions](https://github.com/KaransCode/leetcode-solutions/tree/master/3220-odd-and-even-transactions) |
+| [3570-find-books-with-no-available-copies](https://github.com/KaransCode/leetcode-solutions/tree/master/3570-find-books-with-no-available-copies) |
 ## Game Theory
 |  |
 | ------- |
