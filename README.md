@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/KaransCode/leetcode-solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3731-find-missing-elements](https://github.com/KaransCode/leetcode-solutions/tree/master/3731-find-missing-elements) |
 | [3838-weighted-word-mapping](https://github.com/KaransCode/leetcode-solutions/tree/master/3838-weighted-word-mapping) |
+| [3921-score-validator](https://github.com/KaransCode/leetcode-solutions/tree/master/3921-score-validator) |
 | [3925-concatenate-array-with-reverse](https://github.com/KaransCode/leetcode-solutions/tree/master/3925-concatenate-array-with-reverse) |
 ## Hash Table
 |  |
@@ -173,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1768-merge-strings-alternately](https://github.com/KaransCode/leetcode-solutions/tree/master/1768-merge-strings-alternately) |
 | [2351-first-letter-to-appear-twice](https://github.com/KaransCode/leetcode-solutions/tree/master/2351-first-letter-to-appear-twice) |
 | [3838-weighted-word-mapping](https://github.com/KaransCode/leetcode-solutions/tree/master/3838-weighted-word-mapping) |
+| [3921-score-validator](https://github.com/KaransCode/leetcode-solutions/tree/master/3921-score-validator) |
 ## String Matching
 |  |
 | ------- |
@@ -225,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2022-convert-1d-array-into-2d-array](https://github.com/KaransCode/leetcode-solutions/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/KaransCode/leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3838-weighted-word-mapping](https://github.com/KaransCode/leetcode-solutions/tree/master/3838-weighted-word-mapping) |
+| [3921-score-validator](https://github.com/KaransCode/leetcode-solutions/tree/master/3921-score-validator) |
 | [3925-concatenate-array-with-reverse](https://github.com/KaransCode/leetcode-solutions/tree/master/3925-concatenate-array-with-reverse) |
 ## Memoization
 |  |
