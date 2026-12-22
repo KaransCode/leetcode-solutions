@@ -289,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1729-find-followers-count](https://github.com/KaransCode/leetcode-solutions/tree/master/1729-find-followers-count) |
 | [1741-find-total-time-spent-by-each-employee](https://github.com/KaransCode/leetcode-solutions/tree/master/1741-find-total-time-spent-by-each-employee) |
 | [1757-recyclable-and-low-fat-products](https://github.com/KaransCode/leetcode-solutions/tree/master/1757-recyclable-and-low-fat-products) |
+| [1795-rearrange-products-table](https://github.com/KaransCode/leetcode-solutions/tree/master/1795-rearrange-products-table) |
 | [1890-the-latest-login-in-2020](https://github.com/KaransCode/leetcode-solutions/tree/master/1890-the-latest-login-in-2020) |
 | [1965-employees-with-missing-information](https://github.com/KaransCode/leetcode-solutions/tree/master/1965-employees-with-missing-information) |
 | [1978-employees-whose-manager-left-the-company](https://github.com/KaransCode/leetcode-solutions/tree/master/1978-employees-whose-manager-left-the-company) |
