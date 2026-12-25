@@ -1,0 +1,19 @@
+WITH OrdersIn2019 AS 
+(
+    SELECT 
+        buyer_id,
+        COUNT (buyer_id) AS orders_in_2019
+    FROM Orders
+    WHERE YEAR(order_date) = 2019
+    GROUP BY buyer_id
+)
+
+SELECT 
+    U.user_id AS buyer_id,
+    U.join_date,
+    COALESCE(O.orders_in_2019,0) AS orders_in_2019
+FROM Users U
+LEFT JOIN OrdersIn2019 O
+ON U.user_id = O.buyer_id
+
+ORDER BY buyer_id ASC;
