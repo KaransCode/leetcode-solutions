@@ -299,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/KaransCode/leetcode-solutions/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
 | [3220-odd-and-even-transactions](https://github.com/KaransCode/leetcode-solutions/tree/master/3220-odd-and-even-transactions) |
 | [3475-dna-pattern-recognition](https://github.com/KaransCode/leetcode-solutions/tree/master/3475-dna-pattern-recognition) |
+| [3497-analyze-subscription-conversion](https://github.com/KaransCode/leetcode-solutions/tree/master/3497-analyze-subscription-conversion) |
 | [3521-find-product-recommendation-pairs](https://github.com/KaransCode/leetcode-solutions/tree/master/3521-find-product-recommendation-pairs) |
 | [3570-find-books-with-no-available-copies](https://github.com/KaransCode/leetcode-solutions/tree/master/3570-find-books-with-no-available-copies) |
 | [3580-find-consistently-improving-employees](https://github.com/KaransCode/leetcode-solutions/tree/master/3580-find-consistently-improving-employees) |
