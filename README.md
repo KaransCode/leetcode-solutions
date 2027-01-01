@@ -304,6 +304,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3475-dna-pattern-recognition](https://github.com/KaransCode/leetcode-solutions/tree/master/3475-dna-pattern-recognition) |
 | [3497-analyze-subscription-conversion](https://github.com/KaransCode/leetcode-solutions/tree/master/3497-analyze-subscription-conversion) |
 | [3521-find-product-recommendation-pairs](https://github.com/KaransCode/leetcode-solutions/tree/master/3521-find-product-recommendation-pairs) |
+| [3554-find-category-recommendation-pairs](https://github.com/KaransCode/leetcode-solutions/tree/master/3554-find-category-recommendation-pairs) |
 | [3570-find-books-with-no-available-copies](https://github.com/KaransCode/leetcode-solutions/tree/master/3570-find-books-with-no-available-copies) |
 | [3580-find-consistently-improving-employees](https://github.com/KaransCode/leetcode-solutions/tree/master/3580-find-consistently-improving-employees) |
 | [3586-find-covid-recovery-patients](https://github.com/KaransCode/leetcode-solutions/tree/master/3586-find-covid-recovery-patients) |
